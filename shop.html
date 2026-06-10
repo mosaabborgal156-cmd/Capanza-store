@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تسوق قمصان كرة القدم وملابس التدريب والإكسسوارات في Capanza.ps">
+  <meta property="og:title" content="المتجر | Capanza.ps">
+  <title>المتجر | Capanza.ps</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+</head>
+<body>
+<div id="loading-screen">
+  <div class="loading-logo">Capanza.ps</div>
+  <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  <div class="loading-text">جاري التحميل...</div>
+</div>
+<div class="toast-container"></div>
+<div class="search-overlay">
+  <button class="search-close">✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن منتج...">
+    <span class="search-icon">🔍</span>
+  </div>
+</div>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Capanza.ps</a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html">المتجر</a></li>
+    <li><a href="about.html">من نحن</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-search-btn">🔍</button>
+    <a href="shop.html?wishlist=1" class="nav-wishlist-btn">🤍</a>
+    <a href="cart.html" class="nav-cart-btn">🛒<span class="cart-count"></span></a>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a>
+  <a href="shop.html">🛍️ المتجر</a>
+  <a href="about.html">ℹ️ من نحن</a>
+  <a href="contact.html">📞 تواصل معنا</a>
+  <a href="cart.html">🛒 سلة التسوق</a>
+</div>
+
+<!-- رأس الصفحة -->
+<div class="shop-header">
+  <span class="section-eyebrow">جميع المنتجات</span>
+  <h1 class="section-title" style="margin-top:8px">تسوق <span>مجموعتنا</span></h1>
+  <p style="color:var(--white-50);margin-top:8px">أكثر من 500 منتج أصيل لأشهر أندية العالم</p>
+</div>
+
+<!-- شريط الأدوات -->
+<div class="shop-toolbar">
+  <div style="display:flex;flex-direction:column;gap:10px;flex:1">
+    <!-- فلاتر الأندية -->
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:0.8rem;color:var(--white-50);white-space:nowrap">النادي:</span>
+      <div class="filter-chips">
+        <button class="filter-chip club-filter-chip active" data-club="الكل">الكل</button>
+        <button class="filter-chip club-filter-chip" data-club="ريال مدريد">👑 ريال مدريد</button>
+        <button class="filter-chip club-filter-chip" data-club="برشلونة">🔵 برشلونة</button>
+        <button class="filter-chip club-filter-chip" data-club="أرسنال">🔴 أرسنال</button>
+        <button class="filter-chip club-filter-chip" data-club="مانشستر سيتي">🔵 مانشستر سيتي</button>
+        <button class="filter-chip club-filter-chip" data-club="ليفربول">❤️ ليفربول</button>
+      </div>
+    </div>
+    <!-- فلاتر الفئات -->
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:0.8rem;color:var(--white-50);white-space:nowrap">الفئة:</span>
+      <div class="filter-chips">
+        <button class="filter-chip cat-filter-chip active" data-cat="الكل">الكل</button>
+        <button class="filter-chip cat-filter-chip" data-cat="قمصان">👕 قمصان</button>
+        <button class="filter-chip cat-filter-chip" data-cat="ملابس تدريب">🏋️ تدريب</button>
+        <button class="filter-chip cat-filter-chip" data-cat="بضائع المشجعين">🧣 مشجعون</button>
+        <button class="filter-chip cat-filter-chip" data-cat="إكسسوارات">⚽ إكسسوارات</button>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <div class="shop-search">
+      <span>🔍</span>
+      <input type="text" id="shop-search-input" placeholder="ابحث...">
+    </div>
+    <select class="sort-select" id="sort-select">
+      <option value="popular">الأكثر شعبية</option>
+      <option value="newest">الأحدث</option>
+      <option value="price-asc">السعر: من الأقل</option>
+      <option value="price-desc">السعر: من الأعلى</option>
+      <option value="rating">الأعلى تقييماً</option>
+    </select>
+  </div>
+</div>
+
+<!-- المنتجات -->
+<div class="shop-main">
+  <div id="shop-count" class="shop-count"></div>
+  <div class="products-grid" id="shop-products"></div>
+</div>
+
+<!-- فوتر مبسط -->
+<footer class="footer" style="margin-top:60px">
+  <div class="footer-bottom" style="border-top:none;padding-top:0">
+    <span>© 2024 Capanza.ps — جميع الحقوق محفوظة 🇵🇸</span>
+    <div style="display:flex;gap:16px">
+      <a href="index.html" style="color:var(--white-50)">الرئيسية</a>
+      <a href="cart.html" style="color:var(--white-50)">السلة</a>
+      <a href="contact.html" style="color:var(--white-50)">التواصل</a>
+    </div>
+  </div>
+</footer>
+
+<button class="whatsapp-float">📱</button>
+<button class="back-to-top">↑</button>
+<button class="ai-chat-btn"><span class="pulse-ring"></span>🤖</button>
+<div class="ai-chat-window">
+  <div class="ai-chat-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info"><div class="title">مساعد Capanza الذكي</div><div class="subtitle">متاح 24/7</div></div>
+    <div class="ai-online-dot"></div>
+    <button class="ai-close-btn">✕</button>
+  </div>
+  <div class="ai-messages"></div>
+  <div class="ai-quick-replies">
+    <button class="ai-quick-reply">مساعدة في الاختيار</button>
+    <button class="ai-quick-reply">دليل المقاسات</button>
+    <button class="ai-quick-reply">الخصومات</button>
+  </div>
+  <div class="ai-input-row">
+    <input class="ai-input" type="text" placeholder="اكتب سؤالك...">
+    <button class="ai-send-btn">➤</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

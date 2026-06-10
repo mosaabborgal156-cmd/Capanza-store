@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="سلة التسوق - Capanza.ps">
+  <title>سلة التسوق | Capanza.ps</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+</head>
+<body>
+<div id="loading-screen">
+  <div class="loading-logo">Capanza.ps</div>
+  <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  <div class="loading-text">جاري التحميل...</div>
+</div>
+<div class="toast-container"></div>
+<div class="search-overlay">
+  <button class="search-close">✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن منتج...">
+    <span class="search-icon">🔍</span>
+  </div>
+</div>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Capanza.ps</a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html">المتجر</a></li>
+    <li><a href="about.html">من نحن</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-search-btn">🔍</button>
+    <a href="shop.html?wishlist=1" class="nav-wishlist-btn">🤍</a>
+    <a href="cart.html" class="nav-cart-btn">🛒<span class="cart-count"></span></a>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a>
+  <a href="shop.html">🛍️ المتجر</a>
+  <a href="about.html">ℹ️ من نحن</a>
+  <a href="contact.html">📞 تواصل معنا</a>
+</div>
+
+<div class="cart-page">
+  <!-- مسار التنقل -->
+  <div style="display:flex;align-items:center;gap:8px;font-size:0.85rem;color:var(--white-50);margin-bottom:28px">
+    <a href="index.html" style="color:var(--white-50)">الرئيسية</a>
+    <span>/</span>
+    <span style="color:var(--white)">سلة التسوق</span>
+  </div>
+
+  <div class="section-header" style="text-align:right;margin-bottom:28px">
+    <h1 class="section-title">سلة <span>التسوق</span></h1>
+  </div>
+
+  <div id="cart-content">
+    <!-- يُحشى بالجافاسكريبت -->
+    <div style="text-align:center;padding:80px;color:var(--white-50)">
+      <div class="spinner" style="width:40px;height:40px;margin:0 auto 16px"></div>
+      جاري تحميل السلة...
+    </div>
+  </div>
+</div>
+
+<!-- أقسم مقترحة -->
+<section style="padding:40px 5%;">
+  <h2 class="section-title" style="margin-bottom:28px">قد يعجبك أيضاً <span>⚽</span></h2>
+  <div class="products-grid" id="suggested-products"></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom" style="border-top:none;padding-top:0">
+    <span>© 2024 Capanza.ps — جميع الحقوق محفوظة 🇵🇸</span>
+    <div style="display:flex;gap:16px">
+      <a href="index.html" style="color:var(--white-50)">الرئيسية</a>
+      <a href="shop.html" style="color:var(--white-50)">المتجر</a>
+    </div>
+  </div>
+</footer>
+
+<button class="whatsapp-float">📱</button>
+<button class="back-to-top">↑</button>
+<button class="ai-chat-btn"><span class="pulse-ring"></span>🤖</button>
+<div class="ai-chat-window">
+  <div class="ai-chat-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info"><div class="title">مساعد Capanza الذكي</div><div class="subtitle">متاح 24/7</div></div>
+    <div class="ai-online-dot"></div>
+    <button class="ai-close-btn">✕</button>
+  </div>
+  <div class="ai-messages"></div>
+  <div class="ai-quick-replies">
+    <button class="ai-quick-reply">كيف أكمل طلبي؟</button>
+    <button class="ai-quick-reply">سياسة الشحن</button>
+  </div>
+  <div class="ai-input-row">
+    <input class="ai-input" type="text" placeholder="اكتب سؤالك...">
+    <button class="ai-send-btn">➤</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+// منتجات مقترحة في الكارت
+document.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => {
+    const sugGrid = document.getElementById('suggested-products');
+    if (sugGrid) {
+      const products = JSON.parse(localStorage.getItem('capanza_products') || '[]');
+      const suggestions = products.sort(() => 0.5 - Math.random()).slice(0, 4);
+      sugGrid.innerHTML = suggestions.map((p, i) => {
+        const inWishlist = (JSON.parse(localStorage.getItem('capanza_wishlist') || '[]')).includes(p.id);
+        return `
+          <div class="product-card reveal" data-id="${p.id}">
+            <div class="product-img-wrap">
+              <img src="${p.image}" alt="${p.name}" loading="lazy">
+              ${p.badge ? `<div class="product-badges"><span class="badge badge-${p.badgeType}">${p.badge}</span></div>` : ''}
+            </div>
+            <div class="product-info">
+              <div class="product-club">${p.club}</div>
+              <a href="product.html?id=${p.id}"><h3 class="product-name">${p.name}</h3></a>
+              <div class="product-prices">
+                <span class="price-current">${p.price}₪</span>
+                ${p.oldPrice ? `<span class="price-old">${p.oldPrice}₪</span>` : ''}
+              </div>
+              <button class="product-add-btn" onclick="quickAddToCart(${p.id})">🛒 أضف للسلة</button>
+            </div>
+          </div>`;
+      }).join('');
+      setTimeout(() => {
+        document.querySelectorAll('.reveal').forEach(el => {
+          if (!el.classList.contains('visible')) el.classList.add('visible');
+        });
+      }, 100);
+    }
+  }, 500);
+});
+</script>
+</body>
+</html>

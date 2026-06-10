@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل معنا - Capanza.ps">
+  <title>تواصل معنا | Capanza.ps</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+</head>
+<body>
+<div id="loading-screen">
+  <div class="loading-logo">Capanza.ps</div>
+  <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  <div class="loading-text">جاري التحميل...</div>
+</div>
+<div class="toast-container"></div>
+<div class="search-overlay">
+  <button class="search-close">✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن منتج...">
+    <span class="search-icon">🔍</span>
+  </div>
+</div>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Capanza.ps</a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html">المتجر</a></li>
+    <li><a href="about.html">من نحن</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-search-btn">🔍</button>
+    <a href="shop.html?wishlist=1" class="nav-wishlist-btn">🤍</a>
+    <a href="cart.html" class="nav-cart-btn">🛒<span class="cart-count"></span></a>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a>
+  <a href="shop.html">🛍️ المتجر</a>
+  <a href="about.html">ℹ️ من نحن</a>
+  <a href="contact.html">📞 تواصل معنا</a>
+  <a href="cart.html">🛒 سلة التسوق</a>
+</div>
+
+<!-- رأس الصفحة -->
+<div style="padding:120px 5% 60px;background:var(--bg-secondary);border-bottom:1px solid var(--border);text-align:center">
+  <span class="section-eyebrow">نحن هنا لمساعدتك</span>
+  <h1 class="section-title" style="margin:12px 0">تواصل <span>معنا</span></h1>
+  <p style="color:var(--white-50);max-width:480px;margin:0 auto">فريقنا متاح للإجابة على جميع استفساراتك خلال 24 ساعة</p>
+</div>
+
+<div class="contact-page">
+  <div class="contact-layout">
+    <!-- معلومات التواصل -->
+    <div>
+      <h2 style="font-size:1.3rem;font-weight:700;margin-bottom:20px">معلومات التواصل</h2>
+      <div class="contact-info-cards">
+        <div class="contact-card reveal">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-card-title">العنوان</div>
+            <div class="contact-card-val">نابلس ، فلسطين 🇵🇸</div>
+          </div>
+        </div>
+        <div class="contact-card reveal reveal-delay-1">
+          <div class="contact-icon">📱</div>
+          <div>
+            <div class="contact-card-title">واتساب / هاتف</div>
+            <div class="contact-card-val">
+              <a href="https://wa.me/972595630861" style="color:var(--green)">+972 595 630 861</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card reveal reveal-delay-2">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-card-title">البريد الإلكتروني</div>
+            <div class="contact-card-val">
+              <a href="mailto:info@capanza.ps" style="color:var(--green)">info@capanza.ps</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card reveal reveal-delay-3">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-card-title">ساعات العمل</div>
+            <div class="contact-card-val">السبت – الخميس: 9ص – 9م</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- واتساب مباشر -->
+      <div style="margin-top:24px;background:linear-gradient(135deg,rgba(37,211,102,0.15),rgba(34,197,94,0.05));border:1px solid rgba(37,211,102,0.3);border-radius:var(--radius-lg);padding:24px" class="reveal">
+        <h3 style="font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px">
+          📱 تواصل عبر واتساب
+        </h3>
+        <p style="color:var(--white-50);font-size:0.88rem;margin-bottom:16px">
+          أسرع طريقة للرد. نرد على واتساب خلال دقائق!
+        </p>
+        <a href="https://wa.me/972595630861?text=مرحباً، أريد الاستفسار عن منتجاتكم"
+           class="btn btn-whatsapp" target="_blank" style="width:100%;justify-content:center;display:flex">
+          💬 ابدأ محادثة الآن
+        </a>
+      </div>
+
+      <!-- وسائل التواصل الاجتماعي -->
+      <div style="margin-top:24px" class="reveal">
+        <h3 style="font-weight:700;margin-bottom:14px">تابعنا على وسائل التواصل</h3>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#" class="btn btn-outline btn-sm" style="gap:6px">📸 إنستغرام</a>
+          <a href="#" class="btn btn-outline btn-sm" style="gap:6px">👍 فيسبوك</a>
+          <a href="#" class="btn btn-outline btn-sm" style="gap:6px">🎵 تيك توك</a>
+          <a href="#" class="btn btn-outline btn-sm" style="gap:6px">🐦 تويتر</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نموذج التواصل -->
+    <div class="contact-form-wrap reveal reveal-delay-1">
+      <h2 class="contact-form-title">أرسل لنا رسالة</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">الاسم الكامل *</label>
+            <input class="form-input" type="text" placeholder="مثال: أحمد محمد" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">رقم الهاتف</label>
+            <input class="form-input" type="tel" placeholder="+970 5xx xxx xxx">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">البريد الإلكتروني *</label>
+          <input class="form-input" type="email" placeholder="example@email.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">موضوع الرسالة</label>
+          <select class="form-select">
+            <option value="">اختر الموضوع</option>
+            <option>استفسار عن منتج</option>
+            <option>مشكلة في الطلب</option>
+            <option>طلب إرجاع أو استبدال</option>
+            <option>استفسار عن الشحن</option>
+            <option>اقتراح أو ملاحظة</option>
+            <option>شكوى</option>
+            <option>أخرى</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">رسالتك *</label>
+          <textarea class="form-textarea" placeholder="اكتب رسالتك هنا..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+          📤 إرسال الرسالة
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- الأسئلة الشائعة -->
+<section style="padding:60px 5%;background:var(--bg-secondary);border-top:1px solid var(--border)">
+  <div class="section-header">
+    <span class="section-eyebrow">الأسئلة الشائعة</span>
+    <h2 class="section-title">لديك <span>سؤال؟</span></h2>
+  </div>
+  <div style="max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+    <div class="faq-item glass-card" style="padding:0;overflow:hidden" onclick="toggleFaq(this)">
+      <div style="padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer">
+        <span style="font-weight:600">كيف أتحقق من أن المنتج أصلي؟</span>
+        <span class="faq-icon" style="color:var(--green);font-size:1.2rem;transition:0.3s">＋</span>
+      </div>
+      <div class="faq-body" style="display:none;padding:0 20px 18px;color:var(--white-80);font-size:0.9rem;line-height:1.7">
+        جميع منتجاتنا مرخصة رسمياً من الأندية أو الموردين المعتمدين. كل منتج يأتي مع شهادة أصالة وهولوغرام النادي حيثما ينطبق.
+      </div>
+    </div>
+    <div class="faq-item glass-card" style="padding:0;overflow:hidden" onclick="toggleFaq(this)">
+      <div style="padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer">
+        <span style="font-weight:600">كم تستغرق مدة التوصيل؟</span>
+        <span class="faq-icon" style="color:var(--green);font-size:1.2rem;transition:0.3s">＋</span>
+      </div>
+      <div class="faq-body" style="display:none;padding:0 20px 18px;color:var(--white-80);font-size:0.9rem;line-height:1.7">
+        التوصيل خلال 3-5 أيام عمل لجميع مناطق الضفة الغربية. قد يختلف الوقت لنابلس والقدس حسب ظروف المنطقة.
+      </div>
+    </div>
+    <div class="faq-item glass-card" style="padding:0;overflow:hidden" onclick="toggleFaq(this)">
+      <div style="padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer">
+        <span style="font-weight:600">هل يمكنني إرجاع المنتج؟</span>
+        <span class="faq-icon" style="color:var(--green);font-size:1.2rem;transition:0.3s">＋</span>
+      </div>
+      <div class="faq-body" style="display:none;padding:0 20px 18px;color:var(--white-80);font-size:0.9rem;line-height:1.7">
+        نعم، سياسة الإرجاع 14 يوم من تاريخ الاستلام. شرط أن يكون المنتج بحالته الأصلية وغير مستخدم وبعبوته الأصلية.
+      </div>
+    </div>
+    <div class="faq-item glass-card" style="padding:0;overflow:hidden" onclick="toggleFaq(this)">
+      <div style="padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer">
+        <span style="font-weight:600">ما طرق الدفع المتاحة؟</span>
+        <span class="faq-icon" style="color:var(--green);font-size:1.2rem;transition:0.3s">＋</span>
+      </div>
+      <div class="faq-body" style="display:none;padding:0 20px 18px;color:var(--white-80);font-size:0.9rem;line-height:1.7">
+        ندعم الدفع عند الاستلام (كاش)، التحويل البنكي، والدفع عبر واتساب. نعمل على إضافة بوابة دفع إلكتروني قريباً.
+      </div>
+    </div>
+    <div class="faq-item glass-card" style="padding:0;overflow:hidden" onclick="toggleFaq(this)">
+      <div style="padding:18px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer">
+        <span style="font-weight:600">هل تتوفر كودات خصم؟</span>
+        <span class="faq-icon" style="color:var(--green);font-size:1.2rem;transition:0.3s">＋</span>
+      </div>
+      <div class="faq-body" style="display:none;padding:0 20px 18px;color:var(--white-80);font-size:0.9rem;line-height:1.7">
+        نعم! اشترك في نشرتنا البريدية أو تابعنا على الإنستغرام للحصول على كودات حصرية. يمكنك أيضاً استخدام كود
+        <strong style="color:var(--green)">CAPANZA10</strong> لخصم 10% على أول طلب.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="font-size:1.8rem">Capanza.ps</div>
+      <p>متجرك الأول لقمصان كرة القدم الأصلية في فلسطين.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">📸</a>
+        <a href="#" class="social-btn">👍</a>
+        <a href="#" class="social-btn">🐦</a>
+        <a href="https://wa.me/972595630861" class="social-btn">📱</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>الصفحات</h4>
+      <a href="index.html">الرئيسية</a>
+      <a href="shop.html">المتجر</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="footer-col">
+      <h4>الأندية</h4>
+      <a href="shop.html?club=ريال مدريد">ريال مدريد</a>
+      <a href="shop.html?club=برشلونة">برشلونة</a>
+      <a href="shop.html?club=أرسنال">أرسنال</a>
+      <a href="shop.html?club=ليفربول">ليفربول</a>
+    </div>
+    <div class="footer-col">
+      <h4>خدمة العملاء</h4>
+      <a href="#">سياسة الشحن</a>
+      <a href="#">الإرجاع والاستبدال</a>
+      <a href="#">دليل المقاسات</a>
+      <a href="#">الأسئلة الشائعة</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Capanza.ps — جميع الحقوق محفوظة 🇵🇸</span>
+    <span>صُنع بـ ❤️ في فلسطين</span>
+  </div>
+</footer>
+
+<button class="whatsapp-float">📱</button>
+<button class="back-to-top">↑</button>
+<button class="ai-chat-btn"><span class="pulse-ring"></span>🤖</button>
+<div class="ai-chat-window">
+  <div class="ai-chat-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info"><div class="title">مساعد Capanza الذكي</div><div class="subtitle">متاح 24/7</div></div>
+    <div class="ai-online-dot"></div>
+    <button class="ai-close-btn">✕</button>
+  </div>
+  <div class="ai-messages"></div>
+  <div class="ai-quick-replies">
+    <button class="ai-quick-reply">سياسة الشحن</button>
+    <button class="ai-quick-reply">سياسة الإرجاع</button>
+    <button class="ai-quick-reply">طرق الدفع</button>
+  </div>
+  <div class="ai-input-row">
+    <input class="ai-input" type="text" placeholder="اكتب سؤالك...">
+    <button class="ai-send-btn">➤</button>
+  </div>
+</div>
+
+<script>
+function toggleFaq(item) {
+  const body = item.querySelector('.faq-body');
+  const icon = item.querySelector('.faq-icon');
+  const isOpen = body.style.display !== 'none';
+  body.style.display = isOpen ? 'none' : 'block';
+  icon.textContent = isOpen ? '＋' : '－';
+  icon.style.transform = isOpen ? '' : 'rotate(45deg)';
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>

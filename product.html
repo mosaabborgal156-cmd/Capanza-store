@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تفاصيل المنتج - Capanza.ps">
+  <title>المنتج | Capanza.ps</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+</head>
+<body>
+<div id="loading-screen">
+  <div class="loading-logo">Capanza.ps</div>
+  <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  <div class="loading-text">جاري التحميل...</div>
+</div>
+<div class="toast-container"></div>
+<div class="search-overlay">
+  <button class="search-close">✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن منتج...">
+    <span class="search-icon">🔍</span>
+  </div>
+</div>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Capanza.ps</a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html">المتجر</a></li>
+    <li><a href="about.html">من نحن</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-search-btn">🔍</button>
+    <a href="shop.html?wishlist=1" class="nav-wishlist-btn">🤍</a>
+    <a href="cart.html" class="nav-cart-btn">🛒<span class="cart-count"></span></a>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a>
+  <a href="shop.html">🛍️ المتجر</a>
+  <a href="about.html">ℹ️ من نحن</a>
+  <a href="contact.html">📞 تواصل معنا</a>
+  <a href="cart.html">🛒 سلة التسوق</a>
+</div>
+
+<!-- مسار التنقل -->
+<div style="padding:90px 5% 0;display:flex;align-items:center;gap:8px;font-size:0.85rem;color:var(--white-50)">
+  <a href="index.html" style="color:var(--white-50)">الرئيسية</a>
+  <span>/</span>
+  <a href="shop.html" style="color:var(--white-50)">المتجر</a>
+  <span>/</span>
+  <span style="color:var(--white)">المنتج</span>
+</div>
+
+<!-- تفاصيل المنتج -->
+<div class="product-page">
+  <div id="product-detail">
+    <!-- يُحشى بالجافاسكريبت -->
+    <div style="text-align:center;padding:80px;color:var(--white-50)">
+      <div class="spinner" style="width:40px;height:40px;margin:0 auto 16px"></div>
+      جاري تحميل المنتج...
+    </div>
+  </div>
+</div>
+
+<!-- تبويبات المعلومات الإضافية -->
+<section style="padding:0 5% 60px">
+  <div style="display:flex;gap:0;border-bottom:2px solid var(--border);margin-bottom:32px">
+    <button class="tab-btn active-tab" onclick="switchTab('desc')"
+            style="padding:12px 24px;font-weight:700;font-size:0.9rem;background:none;border:none;color:var(--white);border-bottom:2px solid var(--green);margin-bottom:-2px;cursor:pointer;font-family:var(--font-main)">
+      الوصف
+    </button>
+    <button class="tab-btn" onclick="switchTab('reviews')"
+            style="padding:12px 24px;font-weight:700;font-size:0.9rem;background:none;border:none;color:var(--white-50);cursor:pointer;font-family:var(--font-main)">
+      التقييمات
+    </button>
+    <button class="tab-btn" onclick="switchTab('shipping')"
+            style="padding:12px 24px;font-weight:700;font-size:0.9rem;background:none;border:none;color:var(--white-50);cursor:pointer;font-family:var(--font-main)">
+      الشحن والإرجاع
+    </button>
+  </div>
+
+  <div id="tab-desc" style="display:block">
+    <div style="max-width:700px">
+      <h3 style="font-weight:700;margin-bottom:12px">مواصفات المنتج</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px">
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px">
+          <div style="color:var(--white-50);font-size:0.8rem;margin-bottom:4px">الخامة</div>
+          <div style="font-weight:600">100% بوليستر تقني</div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px">
+          <div style="color:var(--white-50);font-size:0.8rem;margin-bottom:4px">الترخيص</div>
+          <div style="font-weight:600">منتج رسمي مرخص</div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px">
+          <div style="color:var(--white-50);font-size:0.8rem;margin-bottom:4px">الغسيل</div>
+          <div style="font-weight:600">يدوياً أو على 30 درجة</div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px">
+          <div style="color:var(--white-50);font-size:0.8rem;margin-bottom:4px">الضمان</div>
+          <div style="font-weight:600">ضمان 6 أشهر ضد العيوب</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-reviews" style="display:none">
+    <div class="reviews-grid" style="max-width:800px">
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">مع</div>
+          <div><div class="review-name">معتز عرفات</div><div class="review-date">منذ أسبوع</div></div>
+          <span class="stars" style="margin-right:auto">★★★★★</span>
+        </div>
+        <div class="review-text">جودة ممتازة وخياطة محكمة. شعار النادي مطرز بشكل رائع. سعيد جداً بالشراء!</div>
+        <div class="verified-badge">✅ موثق</div>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#A50044,#004D98)">لن</div>
+          <div><div class="review-name">لنا حسين</div><div class="review-date">منذ 10 أيام</div></div>
+          <span class="stars" style="margin-right:auto">★★★★☆</span>
+        </div>
+        <div class="review-text">المنتج جميل والألوان مطابقة للصور. التوصيل كان أسرع مما توقعت.</div>
+        <div class="verified-badge">✅ موثق</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-shipping" style="display:none">
+    <div style="max-width:600px;display:flex;flex-direction:column;gap:16px">
+      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 24px">
+        <h4 style="font-weight:700;margin-bottom:8px;color:var(--green)">🚚 الشحن والتوصيل</h4>
+        <p style="color:var(--white-80);font-size:0.9rem;line-height:1.8">
+          • شحن مجاني للطلبات فوق 299₪<br>
+          • 25₪ للطلبات الأقل من 299₪<br>
+          • التوصيل خلال 3-5 أيام عمل<br>
+          • نوصل لجميع مناطق فلسطين 🇵🇸
+        </p>
+      </div>
+      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 24px">
+        <h4 style="font-weight:700;margin-bottom:8px;color:var(--green)">↩️ سياسة الإرجاع</h4>
+        <p style="color:var(--white-80);font-size:0.9rem;line-height:1.8">
+          • 14 يوم من تاريخ الاستلام<br>
+          • المنتج يجب أن يكون بحالته الأصلية<br>
+          • غير مستخدم وبعبوته الأصلية<br>
+          • استرداد كامل للمبلغ أو استبدال
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- منتجات مرتبطة -->
+<section style="padding:0 5% 80px">
+  <div class="section-header" style="margin-bottom:32px">
+    <h2 class="section-title">منتجات <span>مرتبطة</span></h2>
+  </div>
+  <div class="products-grid" id="related-grid"></div>
+</section>
+
+<!-- فوتر -->
+<footer class="footer">
+  <div class="footer-bottom" style="border-top:none;padding-top:0">
+    <span>© 2024 Capanza.ps — جميع الحقوق محفوظة 🇵🇸</span>
+    <div style="display:flex;gap:16px">
+      <a href="index.html" style="color:var(--white-50)">الرئيسية</a>
+      <a href="shop.html" style="color:var(--white-50)">المتجر</a>
+    </div>
+  </div>
+</footer>
+
+<button class="whatsapp-float">📱</button>
+<button class="back-to-top">↑</button>
+<button class="ai-chat-btn"><span class="pulse-ring"></span>🤖</button>
+<div class="ai-chat-window">
+  <div class="ai-chat-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info"><div class="title">مساعد Capanza الذكي</div><div class="subtitle">متاح 24/7</div></div>
+    <div class="ai-online-dot"></div>
+    <button class="ai-close-btn">✕</button>
+  </div>
+  <div class="ai-messages"></div>
+  <div class="ai-quick-replies">
+    <button class="ai-quick-reply">هل هذا المنتج أصلي؟</button>
+    <button class="ai-quick-reply">ما هو المقاس المناسب؟</button>
+    <button class="ai-quick-reply">سياسة الإرجاع</button>
+  </div>
+  <div class="ai-input-row">
+    <input class="ai-input" type="text" placeholder="اكتب سؤالك...">
+    <button class="ai-send-btn">➤</button>
+  </div>
+</div>
+
+<script>
+function switchTab(tab) {
+  ['desc','reviews','shipping'].forEach(t => {
+    document.getElementById('tab-' + t).style.display = t === tab ? 'block' : 'none';
+  });
+  document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+    const tabs = ['desc','reviews','shipping'];
+    const isActive = tabs[i] === tab;
+    btn.style.color = isActive ? 'var(--white)' : 'var(--white-50)';
+    btn.style.borderBottom = isActive ? '2px solid var(--green)' : 'none';
+  });
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>

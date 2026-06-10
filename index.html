@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Capanza.ps - متجر كرة القدم الأول في فلسطين. قمصان الأندية الأصلية، ملابس التدريب، إكسسوارات كرة القدم. ريال مدريد، برشلونة، أرسنال، مانشستر سيتي، ليفربول.">
+  <meta name="keywords" content="قمصان كرة قدم فلسطين، ريال مدريد، برشلونة، أرسنال، Capanza">
+  <meta property="og:title" content="Capanza.ps | متجر كرة القدم الأول في فلسطين">
+  <meta property="og:description" content="أصيل، متميز، محترف. قمصان الأندية وملابس التدريب الأصلية.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://capanza.ps">
+  <meta property="og:locale" content="ar_PS">
+  <title>Capanza.ps | متجر كرة القدم الأول في فلسطين</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+</head>
+<body>
+
+<!-- شاشة التحميل -->
+<div id="loading-screen">
+  <div class="loading-logo">Capanza.ps</div>
+  <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+  <div class="loading-text">جاري التحميل...</div>
+</div>
+
+<!-- حاوية الإشعارات -->
+<div class="toast-container"></div>
+
+<!-- شريط البحث -->
+<div class="search-overlay">
+  <button class="search-close">✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="ابحث عن قمصان، أندية، ماركات...">
+    <span class="search-icon">🔍</span>
+  </div>
+</div>
+
+<!-- شريط التنقل -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Capanza.ps</a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html">المتجر</a></li>
+    <li><a href="about.html">من نحن</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-search-btn">🔍</button>
+    <a href="shop.html?wishlist=1" class="nav-wishlist-btn">🤍</a>
+    <a href="cart.html" class="nav-cart-btn">
+      🛒
+      <span class="cart-count"></span>
+    </a>
+    <div class="nav-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- القائمة المتنقل -->
+<div class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a>
+  <a href="shop.html">🛍️ المتجر</a>
+  <a href="about.html">ℹ️ من نحن</a>
+  <a href="contact.html">📞 تواصل معنا</a>
+  <a href="cart.html">🛒 سلة التسوق</a>
+  <a href="admin.html">⚙️ لوحة الإدارة</a>
+</div>
+
+<!-- === الهيرو === -->
+<section class="hero">
+  <div class="hero-bg"></div>
+
+  <!-- كرة متحركة ديكور -->
+  <div class="hero-ball" style="font-size:8rem;width:320px;height:320px;">⚽</div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      🇵🇸 المتجر الأول للكرة في فلسطين
+    </div>
+    <h1 class="hero-title">
+      أرتدِ ألوان<br>
+      <span class="grad-text">ناديك بفخر</span>
+    </h1>
+    <p class="hero-desc">
+      قمصان أصلية، ملابس تدريب احترافية، وإكسسوارات حصرية لأشهر الأندية العالمية.
+      شحن سريع لجميع مناطق فلسطين.
+    </p>
+    <div class="hero-actions">
+      <a href="shop.html" class="btn btn-primary btn-lg">🛍️ تسوق الآن</a>
+      <a href="shop.html?cat=قمصان" class="btn btn-outline btn-lg">👕 القمصان</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num" data-count="500" data-suffix="+">0</div>
+        <div class="hero-stat-label">منتج أصيل</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-count="5" data-suffix=" أندية">0</div>
+        <div class="hero-stat-label">أندية عالمية</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-count="10000" data-suffix="+">0</div>
+        <div class="hero-stat-label">عميل سعيد</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === شريط الأندية === -->
+<div class="clubs-strip">
+  <div class="clubs-title">أندية شركاؤنا</div>
+  <div class="clubs-logos">
+    <a href="shop.html?club=ريال مدريد" class="club-logo">👑 ريال مدريد</a>
+    <a href="shop.html?club=برشلونة" class="club-logo">🔵 برشلونة</a>
+    <a href="shop.html?club=أرسنال" class="club-logo">🔴 أرسنال</a>
+    <a href="shop.html?club=مانشستر سيتي" class="club-logo">🔵 مانشستر سيتي</a>
+    <a href="shop.html?club=ليفربول" class="club-logo">❤️ ليفربول</a>
+  </div>
+</div>
+
+<!-- === الفئات === -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-eyebrow">تسوق بالفئة</span>
+    <h2 class="section-title">استكشف <span>مجموعاتنا</span></h2>
+    <p class="section-subtitle">اختر الفئة التي تبحث عنها من تشكيلتنا الواسعة</p>
+  </div>
+  <div class="categories-grid" id="categories-grid"></div>
+</section>
+
+<!-- === وصل حديثاً === -->
+<section class="section" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="section-header">
+    <span class="section-eyebrow">New Arrivals</span>
+    <h2 class="section-title">وصل <span>حديثاً</span></h2>
+    <p class="section-subtitle">أحدث الإضافات لمجموعتنا المميزة</p>
+  </div>
+  <div class="products-grid" id="new-arrivals-grid"></div>
+  <div style="text-align:center;margin-top:32px;">
+    <a href="shop.html" class="btn btn-outline">عرض جميع المنتجات الجديدة →</a>
+  </div>
+</section>
+
+<!-- === المنتجات المميزة === -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-eyebrow">Featured Products</span>
+    <h2 class="section-title">منتجات <span>مختارة لك</span></h2>
+    <p class="section-subtitle">أبرز منتجاتنا التي يعشقها المشجعون</p>
+  </div>
+  <div class="products-grid" id="featured-grid"></div>
+</section>
+
+<!-- === الأكثر مبيعاً === -->
+<section class="section" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="section-header">
+    <span class="section-eyebrow">Best Sellers</span>
+    <h2 class="section-title">الأكثر <span>مبيعاً</span></h2>
+    <p class="section-subtitle">الأكثر طلباً من عملائنا الكرام</p>
+  </div>
+  <div class="products-grid" id="bestsellers-grid"></div>
+  <div style="text-align:center;margin-top:32px;">
+    <a href="shop.html" class="btn btn-primary">🛍️ تسوق المزيد</a>
+  </div>
+</section>
+
+<!-- === بانر العرض === -->
+<section style="padding:60px 5%;background:var(--bg-primary)">
+  <div style="
+    background: linear-gradient(135deg,rgba(59,130,246,0.15),rgba(34,197,94,0.15));
+    border:1px solid var(--border-green);
+    border-radius:var(--radius-xl);
+    padding:50px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:24px;
+    position:relative;
+    overflow:hidden;
+  ">
+    <div style="position:absolute;top:-30px;left:-30px;font-size:8rem;opacity:0.05">⚽</div>
+    <div>
+      <div class="section-eyebrow" style="margin-bottom:10px">عرض محدود</div>
+      <h2 style="font-size:clamp(1.4rem,3vw,2.2rem);font-weight:900;margin-bottom:8px">
+        خصم 20% على جميع قمصان <span style="background:var(--grad-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">الأندية</span>
+      </h2>
+      <p style="color:var(--white-50)">استخدم كود <strong style="color:var(--green)">FOOTBALL20</strong> عند الدفع</p>
+    </div>
+    <a href="shop.html?cat=قمصان" class="btn btn-primary btn-lg">احصل على الخصم 🎉</a>
+  </div>
+</section>
+
+<!-- === التقييمات === -->
+<section class="section" style="background:var(--bg-secondary);border-top:1px solid var(--border)">
+  <div class="section-header">
+    <span class="section-eyebrow">آراء العملاء</span>
+    <h2 class="section-title">ماذا يقول <span>عملاؤنا</span></h2>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="review-header">
+        <div class="review-avatar">أح</div>
+        <div>
+          <div class="review-name">أحمد الخليل</div>
+          <div class="review-date">منذ أسبوعين</div>
+        </div>
+        <span class="stars" style="margin-right:auto">★★★★★</span>
+      </div>
+      <div class="review-text">قميص ريال مدريد وصل بشكل سريع جداً وجودته ممتازة. الخياطة محكمة والألوان نابضة. سأطلب أكثر قريباً!</div>
+      <div class="verified-badge">✅ عملية شراء موثقة</div>
+    </div>
+    <div class="review-card reveal reveal-delay-1">
+      <div class="review-header">
+        <div class="review-avatar" style="background:linear-gradient(135deg,#A50044,#004D98)">سن</div>
+        <div>
+          <div class="review-name">سنا ناصر</div>
+          <div class="review-date">منذ 3 أيام</div>
+        </div>
+        <span class="stars" style="margin-right:auto">★★★★★</span>
+      </div>
+      <div class="review-text">أخيراً متجر فلسطيني محترم لقمصان كرة القدم! اشتريت قميص برشلونة وأنا محبورة جداً. الموقع سهل وسريع.</div>
+      <div class="verified-badge">✅ عملية شراء موثقة</div>
+    </div>
+    <div class="review-card reveal reveal-delay-2">
+      <div class="review-header">
+        <div class="review-avatar" style="background:linear-gradient(135deg,#EF4444,#F97316)">ير</div>
+        <div>
+          <div class="review-name">يوسف رمضان</div>
+          <div class="review-date">منذ أسبوع</div>
+        </div>
+        <span class="stars" style="margin-right:auto">★★★★★</span>
+      </div>
+      <div class="review-text">الخدمة مميزة وأسعار معقولة. طقم التدريب وصل أسرع مما توقعت. أنصح الجميع بالتعامل مع Capanza.ps</div>
+      <div class="verified-badge">✅ عملية شراء موثقة</div>
+    </div>
+    <div class="review-card reveal reveal-delay-3">
+      <div class="review-header">
+        <div class="review-avatar" style="background:linear-gradient(135deg,#6CABDD,#1C2C5B)">مح</div>
+        <div>
+          <div class="review-name">محمود القاسم</div>
+          <div class="review-date">منذ شهر</div>
+        </div>
+        <span class="stars" style="margin-right:auto">★★★★☆</span>
+      </div>
+      <div class="review-text">منتجات عالية الجودة ومقاسات دقيقة. قميص مانشستر سيتي رائع. نقطة الشحن المجاني فوق 299₪ ممتازة!</div>
+      <div class="verified-badge">✅ عملية شراء موثقة</div>
+    </div>
+  </div>
+</section>
+
+<!-- === النشرة البريدية === -->
+<div class="newsletter">
+  <div class="newsletter-inner">
+    <h2 class="newsletter-title">اشترك في نشرتنا البريدية</h2>
+    <p class="newsletter-subtitle">احصل على أحدث العروض والإضافات الجديدة مباشرة في بريدك</p>
+    <form class="newsletter-form" novalidate>
+      <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+      <button type="submit" class="btn btn-primary">اشترك الآن</button>
+    </form>
+  </div>
+</div>
+
+<!-- === الفوتر === -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="font-size:1.8rem">Capanza.ps</div>
+      <p>متجرك الأول لقمصان كرة القدم الأصلية وملابس الرياضة الاحترافية في فلسطين. نجلب لك ألوان ناديك المفضل بجودة عالمية.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" title="إنستغرام">📸</a>
+        <a href="#" class="social-btn" title="فيسبوك">👍</a>
+        <a href="#" class="social-btn" title="تويتر">🐦</a>
+        <a href="https://wa.me/970599000000" class="social-btn" title="واتساب">📱</a>
+        <a href="#" class="social-btn" title="تيك توك">🎵</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <a href="index.html">الرئيسية</a>
+      <a href="shop.html">المتجر</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="admin.html">لوحة الإدارة</a>
+    </div>
+    <div class="footer-col">
+      <h4>الأندية</h4>
+      <a href="shop.html?club=ريال مدريد">ريال مدريد</a>
+      <a href="shop.html?club=برشلونة">برشلونة</a>
+      <a href="shop.html?club=أرسنال">أرسنال</a>
+      <a href="shop.html?club=مانشستر سيتي">مانشستر سيتي</a>
+      <a href="shop.html?club=ليفربول">ليفربول</a>
+    </div>
+    <div class="footer-col">
+      <h4>خدمة العملاء</h4>
+      <a href="#">سياسة الشحن</a>
+      <a href="#">الإرجاع والاستبدال</a>
+      <a href="#">دليل المقاسات</a>
+      <a href="#">الأسئلة الشائعة</a>
+      <a href="contact.html">اتصل بنا</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Capanza.ps — جميع الحقوق محفوظة 🇵🇸</span>
+    <span>صُنع بـ ❤️ في فلسطين</span>
+  </div>
+</footer>
+
+<!-- أزرار عائمة -->
+<button class="whatsapp-float" title="تواصل عبر واتساب">📱</button>
+<button class="back-to-top" title="العودة للأعلى">↑</button>
+
+<!-- مساعد الذكاء الاصطناعي -->
+<button class="ai-chat-btn" title="المساعد الذكي">
+  <span class="pulse-ring"></span>
+  🤖
+</button>
+<div class="ai-chat-window">
+  <div class="ai-chat-header">
+    <div class="ai-avatar">🤖</div>
+    <div class="ai-header-info">
+      <div class="title">مساعد Capanza الذكي</div>
+      <div class="subtitle">متاح 24/7 لمساعدتك</div>
+    </div>
+    <div class="ai-online-dot"></div>
+    <button class="ai-close-btn">✕</button>
+  </div>
+  <div class="ai-messages"></div>
+  <div class="ai-quick-replies">
+    <button class="ai-quick-reply">قمصان ريال مدريد</button>
+    <button class="ai-quick-reply">عروض وخصومات</button>
+    <button class="ai-quick-reply">سياسة الشحن</button>
+    <button class="ai-quick-reply">دليل المقاسات</button>
+  </div>
+  <div class="ai-input-row">
+    <input class="ai-input" type="text" placeholder="اكتب سؤالك هنا...">
+    <button class="ai-send-btn">➤</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
